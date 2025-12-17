@@ -1,5 +1,5 @@
-const animate = require("tailwindcss-animate");
-
+//const animate = require("tailwindcss-animate");
+import animate from "tailwindcss-animate";
 module.exports = {
   darkMode: ["class"],
   content: [
